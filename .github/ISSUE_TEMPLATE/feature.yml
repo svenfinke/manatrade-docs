@@ -1,0 +1,24 @@
+name: Feature
+description: A wish for something new or different
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public. Please leave out private data, also in pictures.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need, and why?
+      description: The situation in which something is missing or too laborious.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What should be possible afterwards?
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What should stay as it is, or is not needed?
