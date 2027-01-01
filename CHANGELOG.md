@@ -4,7 +4,7 @@ What changed for users, newest first.
 
 ## Next update
 
-Nothing yet.
+- **Report bugs and request features.** "Help & feedback" in the account menu, or under "More" on phones, shows how to report a bug or request a feature. It is also linked on the sign-in page.
 
 ## December 2026
 
